@@ -1,0 +1,15 @@
+button{
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    background-color: #F48B6C;
+    &:hover{
+        cursor: pointer;
+        background-color: #F8B298;
+    }
+    &:active{
+        cursor: pointer;
+        background-color: #FAF6F0;
+        color: #6C6A7A;
+    }
+}
