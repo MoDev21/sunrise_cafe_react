@@ -1,0 +1,52 @@
+    .menu_item {
+        background-color: #FAF6F0;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        width: 210px;
+        height: 345px;
+        .menu_item__image_container{
+            width: 100%;
+            height: 250px;
+            border-radius: 15px;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            overflow: hidden;
+            img{
+                width: 100%;
+                height: auto;
+            }
+        }
+        .menu_item__detaile_container{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 8px;
+            h3{
+                text-align: start;
+            }
+            .tag{
+                border-radius: 50px;
+                background-color: #f0c97f;
+                color: black;
+                width: max-content;
+                padding: 0px 10px;
+                font-size: 0.5rem;
+            }
+            h5{
+                text-align: start;
+            }
+            .buy_buttom__section{
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+            }
+        }
+
+    }

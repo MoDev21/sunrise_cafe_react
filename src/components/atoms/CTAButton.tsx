@@ -4,9 +4,9 @@ import "./CTAButton.css"
 export default function CTAButton({ ...props }) {
   return (
     <button>
-      <p>
+      <h4>
         {props.name}
-      </p>
+      </h4>
     </button>
   )
 }

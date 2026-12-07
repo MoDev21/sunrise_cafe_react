@@ -5,6 +5,7 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 import NavBar from './components/molecules/NavBar'
 import CTAButton from './components/atoms/CTAButton'
+import MenuItem from './components/molecules/MenuItem'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,8 +16,6 @@ function App() {
         <NavBar />
       </div>
       <section id="center">
-
-
         <div>
           <h1>Start Your <br /> Morning <br /> Bright</h1>
           <div
@@ -35,7 +34,14 @@ function App() {
         </div>
       </section>
       <section>
-
+        <h2>Specialties</h2>
+        <div className='special_menu_items__container'>
+          <MenuItem />
+          <MenuItem />
+          <MenuItem />
+          <MenuItem />
+        </div>
+        <CTAButton name={'Full Menu'} />
       </section>
 
       <div className="ticks"></div>

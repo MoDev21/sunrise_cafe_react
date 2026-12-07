@@ -84,8 +84,16 @@
     flex-direction: columns;
     align-items: start;
     gap: 20px;
-
 }
+
+.special_menu_items__container {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
 
 #next-steps {
   display: flex;

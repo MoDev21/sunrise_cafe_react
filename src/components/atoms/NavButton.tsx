@@ -1,8 +1,12 @@
 import { useEffect } from "react";
 import './NavButton.css'
 
+interface NavBtnProps {
+  name: string,
+  icon?: URL
+}
 
-export default function NavButton() {
+export default function NavButton({name, icon}: NavBtnProps) {
   return (
     <>
       <li>
@@ -10,7 +14,7 @@ export default function NavButton() {
           href=""
           target="_blank"
         >
-          <p>NavButton</p>
+          <p>{name}</p>
         </a>
       </li>
     </>
