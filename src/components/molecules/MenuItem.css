@@ -1,11 +1,17 @@
     .menu_item {
         background-color: #FAF6F0;
-        border-radius: 15px;
+        border-radius: 20px;
         display: flex;
         flex-direction: column;
         justify-content: start;
         width: 210px;
         height: 345px;
+        &:hover {
+            cursor: pointer;
+            outline: #F8B298 solid 8px;
+            border-radius: 20px;
+            position: relative;
+        }
         .menu_item__image_container{
             width: 100%;
             height: 250px;
@@ -49,4 +55,61 @@
             }
         }
 
+    }
+
+    .specialties_menu_section{
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        background-color: #F48B6C;
+        height: 80dvh;
+        justify-content: center;
+    }
+
+
+
+    .about_us_home__section{
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+        justify-content: flex-end;
+        height: 100dvh;
+        background-image: url('src/assets/home_images/toa-heftiba-6bKpHAun4d8-unsplash.jpg');
+        .about_us_home__detail_section{
+            display: flex;
+            flex-wrap: nowrap;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            width: 35%;
+            background: #6C6A7A;
+            background: linear-gradient(270deg, rgba(108, 106, 122, 1) 65%, rgba(255, 255, 255, 0) 100%);
+            padding-left: 300px;
+            height: 100%;
+            justify-content: center;
+            h4{
+                text-align: left;
+            }
+        }
+    }
+
+    .testimonial__section{
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        justify-content: center;
+        .testimonial__section__testimonial__row{
+            display: flex;
+            flex-wrap: nowrap;
+            flex-direction: row;
+            align-items: center;
+            gap: 20px;
+            justify-content: center; 
+        }
     }

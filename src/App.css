@@ -52,6 +52,7 @@
     align-items: center;
     /* flex-wrap: wrap; */
     margin: 0;
+
 }
 
 #center {
@@ -64,6 +65,10 @@
     align-items: flex-start;
     margin: 0px 96px;
     height: 100dvh;
+    background-image: url(src/assets/home_images/anshu-a-esU8sgp31zg-unsplash.jpg);
+    background-size: cover;
+    margin: 0;
+    padding: 0 80px;
     h1 {
         text-align: left;
         line-height: 6rem;
@@ -118,6 +123,11 @@
     flex-direction: column;
     text-align: center;
   }
+}
+
+.testimonial__section {
+    height: 100dvh;
+    background-color: #6C6A7A;
 }
 
 #docs {

@@ -6,9 +6,53 @@ import './App.css'
 import NavBar from './components/molecules/NavBar'
 import CTAButton from './components/atoms/CTAButton'
 import MenuItem from './components/molecules/MenuItem'
+import TestamonialBlock from './components/molecules/TestamonialBlock'
 
 function App() {
   const [count, setCount] = useState(0)
+  interface MenuItem {
+    id: number;
+    icon: string;
+    name: string;
+    handle: string;
+    rating: number;
+    testamony: string; // Optional property
+  }
+
+  const testamonial_array: MenuItem[] = [
+    {
+      id: 1,
+      icon: "src/assets/home_images/testamonials/elizeu-dias-2EGNqazbAMk-unsplash.jpg",
+      name: "Derek",
+      handle: "@dereknoworry",
+      rating: 5,
+      testamony: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus pharetra pellentesque risus, nec tempor ligula pharetra a. Etiam semper a tellus vehicula lobortis. Praesent in nibh at quam tincidunt cursus. Donec dictum commodo elementum. Praesent facilisis, mi sed vulputate commodo, elit elit imperdiet mi, in auctor urna tellus at mauris. Praesent facilisis, mi sed vulputate commodo, elit elit imperdiet mi, in auctor urna tellus at mauris."
+    },
+    {
+      id: 2,
+      icon: "src/assets/home_images/testamonials/kaung-minn-kent-6GwRTTKKUvc-unsplash.jpg",
+      name: "Kaung",
+      handle: "@kaungminn",
+      rating: 4,
+      testamony: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus pharetra pellentesque risus, nec tempor ligula pharetra a. Etiam semper a tellus vehicula lobortis. Praesent in nibh at quam tincidunt cursus. Donec dictum commodo elementum. Praesent facilisis, mi sed vulputate commodo, elit elit imperdiet mi, in auctor urna tellus at mauris. Praesent facilisis, mi sed vulputate commodo, elit elit imperdiet mi, in auctor urna tellus at mauris."
+    },
+    {
+      id: 3,
+      icon: "src/assets/home_images/testamonials/brooke-cagle-xpJqm-Om3vY-unsplash.jpg",
+      name: "Kaung",
+      handle: "@waterbuffalo",
+      rating: 5,
+      testamony: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus pharetra pellentesque risus, nec tempor ligula pharetra a. Etiam semper a tellus vehicula lobortis. Praesent in nibh at quam tincidunt cursus. Donec dictum commodo elementum. Praesent facilisis, mi sed vulputate commodo, elit elit imperdiet mi, in auctor urna tellus at mauris. Praesent facilisis, mi sed vulputate commodo, elit elit imperdiet mi, in auctor urna tellus at mauris."
+    },
+    {
+      id: 4,
+      icon: "src/assets/home_images/testamonials/paul-kapischka-M58gP7tAM54-unsplash.jpg",
+      name: "Paul",
+      handle: "@paulerika",
+      rating: 4,
+      testamony: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus pharetra pellentesque risus, nec tempor ligula pharetra a. Etiam semper a tellus vehicula lobortis. Praesent in nibh at quam tincidunt cursus. Donec dictum commodo elementum. Praesent facilisis, mi sed vulputate commodo, elit elit imperdiet mi, in auctor urna tellus at mauris. Praesent facilisis, mi sed vulputate commodo, elit elit imperdiet mi, in auctor urna tellus at mauris."
+    }
+  ]
 
   return (
     <>
@@ -33,7 +77,7 @@ function App() {
           </div>
         </div>
       </section>
-      <section>
+      <section className='specialties_menu_section'>
         <h2>Specialties</h2>
         <div className='special_menu_items__container'>
           <MenuItem />
@@ -42,6 +86,24 @@ function App() {
           <MenuItem />
         </div>
         <CTAButton name={'Full Menu'} />
+      </section>
+
+      <section className="about_us_home__section">
+        <div className="about_us_home__detail_section">
+          <h2>About us</h2>
+          <h3>Step inside, settle in, and make yourself at home. From your first morning sip to a leisurely catch-up with friends, our café is a welcoming place to pause, connect, and enjoy the little moments.</h3>
+          <CTAButton name={'Our Story'} />
+        </div>
+
+      </section>
+
+      <section className="testimonial__section">
+        <h2>Customer Reviews</h2>
+        <div className="testimonial__section__testimonial__row">
+          {testamonial_array.map((testamony) => (
+            <TestamonialBlock icon={testamony.icon} handle={testamony.handle} rating={testamony.rating} testamony={testamony.testamony}/>
+          ))}
+        </div>
       </section>
 
       <div className="ticks"></div>
