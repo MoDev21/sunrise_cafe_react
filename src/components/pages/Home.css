@@ -1,0 +1,74 @@
+#center {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    place-content: center;
+    place-items: center;
+    flex-grow: 1;
+    align-items: flex-start;
+    margin: 0px 96px;
+    height: 100dvh;
+    background-image: url(src/assets/home_images/anshu-a-esU8sgp31zg-unsplash.jpg);
+    background-size: cover;
+    margin: 0;
+    padding: 0 80px;
+    h1 {
+        text-align: left;
+        line-height: 6rem;
+    }
+    p {
+        text-align: left;
+        font-size: 32px;
+        line-height: 1.2;
+    }
+    @media (max-width: 1024px) {
+        padding: 32px 20px 24px;
+        gap: 18px;
+    }
+}
+
+.hero_section__btn_row{
+    display: flex;
+    flex-direction: columns;
+    align-items: start;
+    gap: 20px;
+}
+
+.special_menu_items__container {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+#next-steps {
+  display: flex;
+  border-top: 1px solid var(--border);
+  text-align: left;
+
+  & > div {
+    flex: 1 1 0;
+    padding: 32px;
+    @media (max-width: 1024px) {
+      padding: 24px 20px;
+    }
+  }
+
+  .icon {
+    margin-bottom: 16px;
+    width: 22px;
+    height: 22px;
+  }
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.testimonial__section {
+    height: 100dvh;
+    background-color: #6C6A7A;
+}

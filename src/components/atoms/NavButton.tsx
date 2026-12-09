@@ -1,21 +1,22 @@
 import { useEffect } from "react";
 import './NavButton.css'
-
+import { Link } from "react-router-dom";
 interface NavBtnProps {
   name: string,
-  icon?: URL
+  icon?: URL,
+  link: string
 }
 
-export default function NavButton({name, icon}: NavBtnProps) {
+export default function NavButton({name, link, icon}: NavBtnProps) {
   return (
     <>
       <li>
-        <a
-          href=""
+        <Link
+          to={link}
           target="_blank"
         >
           <p>{name}</p>
-        </a>
+        </Link>
       </li>
     </>
   )

@@ -11,10 +11,10 @@ export default function NavBar() {
           style={{ height: '40px' }}
       />
       <ul>
-        <NavButton name="Home"/>
-        <NavButton name='Menu'/>
-        <NavButton name='About'/>
-        <NavButton name='Contact'/>
+        <NavButton name="Home" link="/"/>
+        <NavButton name='Menu' link="/menu"/>
+        <NavButton name='About' link="/about"/>
+        <NavButton name='Contact' link="/contact"/>
       </ul>
     </nav>
   )
