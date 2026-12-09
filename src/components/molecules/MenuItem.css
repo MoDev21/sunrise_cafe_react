@@ -57,6 +57,13 @@
 
     }
 
+    .tags__container{
+        display: flex;
+        flex-direction: row;
+        gap: 5px;
+        
+    }
+
     .specialties_menu_section{
         display: flex;
         flex-wrap: nowrap;
