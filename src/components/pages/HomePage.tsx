@@ -2,11 +2,12 @@ import { useState } from "react";
 import heroImg from '../../assets/hero.png'
 import reactLogo from '../../assets/react.svg'
 import viteLogo from '../../assets/vite.svg'
-import NavBar from '../../components/molecules/NavBar'
-import CTAButton from '../../components/atoms/CTAButton'
-import MenuItem from '../../components/molecules/MenuItem'
-import TestamonialBlock from '../../components/molecules/TestamonialBlock'
-import './Home.css'
+import NavBar from '../molecules/NavBar'
+import CTAButton from '../atoms/CTAButton'
+import MenuItem from '../molecules/MenuItem'
+import TestamonialBlock from '../molecules/TestamonialBlock'
+import './HomePage.css'
+import Menu from "../organisms/Menu";
 
 
 export default function Home() {
@@ -78,7 +79,8 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className='specialties_menu_section'>
+      <Menu />
+      {/*<section className='specialties_menu_section'>
         <h2>Specialties</h2>
         <div className='special_menu_items__container'>
           <MenuItem />
@@ -87,7 +89,7 @@ export default function Home() {
           <MenuItem />
         </div>
         <CTAButton name={'Full Menu'} />
-      </section>
+      </section>*/}
   
       <section className="about_us_home__section">
         <div className="about_us_home__detail_section">

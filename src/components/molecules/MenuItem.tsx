@@ -21,7 +21,15 @@ export default function MenuItem({id, image, name, tags, price, description}: Me
         <h4>{name}</h4>
         <div className="tags__container">
           {tags.map((tag) => (
-            <div className="tag">{tag}</div>
+            <div
+              className="tag"
+              style={{
+                backgroundColor: tag === "Gluten Free" ? "#f0c97f" : tag === "Nut Free" ? "#F8B298" : tag === "Vegan" ? "#879A8D" : "#F8B298"
+                // backgroundColor:tag === "Gluten Free" ? "#f0c97f" : tag === "Nut Free" ? "#F8B298" : tag === "Vegan" ? "#879A8D" : "#F8B298"
+              }}
+            >
+              {tag}
+            </div>
           ))}
         </div>
 
