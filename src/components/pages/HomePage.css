@@ -34,14 +34,27 @@
     gap: 20px;
 }
 
-.special_menu_items__container {
+.specialties_menu_section{
     display: flex;
     flex-wrap: nowrap;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    background-color: #F48B6C;
+    height: 80dvh;
+    justify-content: center;
+}
+
+
+
+.special_menu_items__container {
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     gap: 20px;
+    width: auto;
 }
-
 
 #next-steps {
   display: flex;

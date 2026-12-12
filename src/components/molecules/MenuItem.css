@@ -29,9 +29,10 @@
         .menu_item__detaile_container{
             display: flex;
             flex-direction: column;
-            justify-content: center;
+            justify-content: space-between;
             align-items: flex-start;
             padding: 8px;
+            height: 24dvh;
             h3{
                 text-align: start;
             }
@@ -62,17 +63,6 @@
         flex-direction: row;
         gap: 5px;
         
-    }
-
-    .specialties_menu_section{
-        display: flex;
-        flex-wrap: nowrap;
-        flex-direction: column;
-        align-items: center;
-        gap: 40px;
-        background-color: #F48B6C;
-        height: 80dvh;
-        justify-content: center;
     }
 
 

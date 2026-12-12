@@ -24,7 +24,7 @@ export default function MenuItem({id, image, name, tags, price, description}: Me
             <div
               className="tag"
               style={{
-                backgroundColor: tag === "Gluten Free" ? "#f0c97f" : tag === "Nut Free" ? "#F8B298" : tag === "Vegan" ? "#879A8D" : "#F8B298"
+                backgroundColor: tag === "Gluten Free" ? "#f0c97f" : tag === "Nut Free" ? "#9C9CAB" : tag === "Vegan" ? "#879A8D" : "#F8B298"
                 // backgroundColor:tag === "Gluten Free" ? "#f0c97f" : tag === "Nut Free" ? "#F8B298" : tag === "Vegan" ? "#879A8D" : "#F8B298"
               }}
             >

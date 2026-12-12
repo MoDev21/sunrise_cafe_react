@@ -13,7 +13,6 @@ export default function NavButton({name, link, icon}: NavBtnProps) {
       <li>
         <Link
           to={link}
-          target="_blank"
         >
           <p>{name}</p>
         </Link>

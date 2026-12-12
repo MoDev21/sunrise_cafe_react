@@ -12,7 +12,7 @@ import Menu from "../organisms/Menu";
 
 export default function Home() {
   const [count, setCount] = useState(0)
-  interface MenuItem {
+  interface TestamonyItem {
     id: number;
     icon: string;
     name: string;
@@ -21,7 +21,7 @@ export default function Home() {
     testamony: string; // Optional property
   }
 
-  const testamonial_array: MenuItem[] = [
+  const testamonial_array: TestamonyItem[] = [
     {
       id: 1,
       icon: "src/assets/home_images/testamonials/elizeu-dias-2EGNqazbAMk-unsplash.jpg",
@@ -55,6 +55,52 @@ export default function Home() {
       testamony: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus pharetra pellentesque risus, nec tempor ligula pharetra a. Etiam semper a tellus vehicula lobortis. Praesent in nibh at quam tincidunt cursus. Donec dictum commodo elementum. Praesent facilisis, mi sed vulputate commodo, elit elit imperdiet mi, in auctor urna tellus at mauris. Praesent facilisis, mi sed vulputate commodo, elit elit imperdiet mi, in auctor urna tellus at mauris."
     }
   ]
+
+  type tag = "Normal" | "Gluten Free" | "Nut Free" | "Vegan" 
+  interface MenuItem {
+    id: number;
+    image: string;
+    name: string;
+    tags: tag[];
+    price: number;
+    description: string; // Optional property
+  }
+  
+  const menu_array: MenuItem[] = [
+    {
+      id: 1,
+      image: "src/assets/menu_images/cappuccino.jpg",
+      name: "Cappuccino",
+      tags: ["Gluten Free"],
+      price: 4.50,
+      description: "Rich espresso, steamed milk, and a layer of foam."
+    },
+    {
+      id: 2,
+      image: "src/assets/menu_images/cafe_latte.jpg",
+      name: "Café Latte",
+      tags: ["Normal", "Vegan"],
+      price: 4.50,
+      description: "Rich espresso with steamed milk and a silky layer of foam."
+    },
+    {
+      id: 3,
+      image: "src/assets/menu_images/berry_waffles.jpg",
+      name: "Berry Waffles",
+      tags: ["Normal", "Gluten Free"],
+      price: 7.50,
+      description: "Golden waffles with fresh strawberries, banana and a sweet drizzle."
+    },
+    {
+      id: 4,
+      image: "src/assets/menu_images/americano.jpg",
+      name: "Americano",
+      tags: ["Vegan"],
+      price: 3.50,
+      description: "Espresso diluted with hot water for a milder taste."
+    },
+  ]
+  
   
   return (
     <>
@@ -79,7 +125,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <Menu />
+      <Menu menu_title={"Specialties"} menu_array={menu_array} section_class={"specialties_menu_section"} container_class={"special_menu_items__container"}/>
       {/*<section className='specialties_menu_section'>
         <h2>Specialties</h2>
         <div className='special_menu_items__container'>

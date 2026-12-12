@@ -1,0 +1,37 @@
+.menu_section{
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    background-color: #6C6A7A;
+    height: auto;
+    justify-content: center;
+    /* width: 101%; */
+    padding: 12dvh 38dvh;
+}
+
+
+.menu_items__container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    width: auto;
+    flex-direction: row;
+}
+
+
+.seansonal_special_section{
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    background-color: #6C6A7A00;
+    height: auto;
+    justify-content: center;
+    /* width: 101%; */
+    padding: 12dvh 38dvh;
+}
