@@ -6,6 +6,7 @@ import NavBar from '../molecules/NavBar'
 import CTAButton from '../atoms/CTAButton'
 import TestamonialBlock from '../molecules/TestamonialBlock'
 import Menu from "../organisms/Menu";
+import "./MenuPage.css"
 
 type tag = "Normal" | "Gluten Free" | "Nut Free" | "Vegan" 
 interface MenuItem {
@@ -265,19 +266,20 @@ export default function Home() {
       <div className='navbar_container'>
         <NavBar />
       </div>
-      <section id="center">
-        <div>
-          <h1>Start Your <br /> Morning <br /> Bright</h1>
+      <section id="menu_header">
+        <div className="menu_header_content">
+          <h1>Autumn Special</h1>
           <div
             style={{
               marginBottom:"20px"
             }}>
               <p>
-                Handcrafted coffee and freshly <br/> baked treats, served warm <br/> every day.
+                From sept 28 to nov 3
               </p>
           </div>
           <Menu menu_title={""} menu_array={special_menu_array} section_class={"seansonal_special_section"} container_class={"menu_items__container"}/>
         </div>
+        <img className="header_bg_image" src="src/assets/menu_images/header/Group16.png" alt="" />
       </section>
       <Menu menu_title={"Menu"} menu_array={menu_array} section_class={"menu_section"} container_class={"menu_items__container"}/>
 
