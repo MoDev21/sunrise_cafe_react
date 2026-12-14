@@ -1,6 +1,7 @@
 #menu_header{
     height: 100dvh;
     background-color: #F48B6C;
+    padding: auto;
     .menu_header_content{
         display: flex;
         flex-direction: column;
