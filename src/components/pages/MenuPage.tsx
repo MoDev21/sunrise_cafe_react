@@ -254,6 +254,14 @@ const menu_array: MenuItem[] = [
     price: 8.00,
     description: "Turkey, avocado, and tomato on sourdough."
   },
+  {
+    id: 26,
+    image: "src/assets/menu_images/turkey_avocado_sandwich.jpg",
+    name: "Turkey & Avocado Sandwich",
+    tags: ["Vegan"],
+    price: 8.00,
+    description: "Turkey, avocado, and tomato on sourdough."
+  },
 ]
 
 export default function Home() {
@@ -268,17 +276,13 @@ export default function Home() {
       <section id="menu_header">
         <div className="menu_header_content">
           <h1>Autumn Special</h1>
-          <div
-            style={{
-              marginBottom:"20px"
-            }}>
-              <p>
-                From sept 28 to nov 3
-              </p>
-          </div>
-          <Menu menu_title={""} menu_array={special_menu_array} section_class={"seansonal_special_section"} container_class={"menu_items__container"}/>
+          <h3>
+            From sept 28 to nov 3
+          </h3>
+          <Menu menu_title={""} menu_array={special_menu_array} section_class={"seansonal_special_section"} container_class={"seansonal_special_menu_items__container"}/>
         </div>
         <img className="header_bg_image" src="src/assets/menu_images/header/Group16.png" alt="" />
+        <img className="header_bg_image_2" src="src/assets/menu_images/header/Group16.png" alt="" />
       </section>
       <Menu menu_title={"Menu"} menu_array={menu_array} section_class={"menu_section"} container_class={"menu_items__container"}/>
 

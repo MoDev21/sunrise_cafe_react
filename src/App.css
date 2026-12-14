@@ -130,3 +130,9 @@
     border-right-color: var(--border);
   }
 }
+
+section{
+    margin: 20px;
+    border-radius: 20px;
+    overflow: hidden;
+}

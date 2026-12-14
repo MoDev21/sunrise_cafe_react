@@ -1,19 +1,41 @@
 #menu_header{
-    height: 100dvh;
+    position: relative;
+    height: 75dvh;
     background-color: #F48B6C;
-    padding: auto;
+    padding: 20dvh 0 0 0;
+    overflow: hidden;
     .menu_header_content{
         display: flex;
         flex-direction: column;
         justify-content: center;
         align-items: center;
         align-content: center;
+        position: relative;
         z-index: 1;
+        gap: 20px;
+        h3{
+            color: #FAF6F0;
+        }
+
     }
     .header_bg_image{
         position: absolute;
         z-index: 0;
         width: 100%;
         height: 100%;
+        top: 0;
+        left: 0;
+        opacity: 0.5;
+    }
+
+    .header_bg_image_2{
+        position: absolute;
+        z-index: 0;
+        width: 100%;
+        height: 100%;
+        top: 57%;
+        left: 3%;
+        opacity: 0.5;
+        rotate: 180deg;
     }
 }
