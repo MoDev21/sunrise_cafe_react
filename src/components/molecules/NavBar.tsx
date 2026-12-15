@@ -1,12 +1,12 @@
 import { useEffect } from "react";
 import NavButton from "../atoms/NavButton";
 import "./NavBar.css"
-import reactLogo from '../../assets/react.svg'
+import Logo from '../../assets/SunriseCafeLogo.png'
 export default function NavBar() {
   return (
     <nav>
       <img
-          src={reactLogo}
+          src={Logo}
           alt="React Logo"
           style={{ height: '40px' }}
       />

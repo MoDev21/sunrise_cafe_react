@@ -19,11 +19,11 @@ nav {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    background-color: white;
+    background-color: #FAF6F0;
     width: 80%;
     border-radius: 20px;
     padding: 0 20px;
-
+    
     ul{
         display: flex;
         flex-direction: row;

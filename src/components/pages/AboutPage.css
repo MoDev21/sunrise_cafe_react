@@ -1,0 +1,93 @@
+.commitment__section{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    .commitment__section_container{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+        .commitment_card{
+            width: 450px;
+            border-radius: 20px;
+            display: flex;
+            overflow: hidden;
+            .commitment_card__content{
+                display: flex;
+                flex-direction: column;
+                align-content: center;
+                justify-content: center;
+                align-items: center;
+                gap: 20px;
+                padding: 50% 20px 48px;
+                /*background: #6C6A7A;
+                background: -webkit-linear-gradient(0deg, rgba(108, 106, 122, 1) 50%, rgba(255, 255, 255, 0) 100%);
+                background: -moz-linear-gradient(0deg, rgba(108, 106, 122, 1) 50%, rgba(255, 255, 255, 0) 100%);
+                background: linear-gradient(0deg, rgba(108, 106, 122, 1) 50%, rgba(255, 255, 255, 0) 100%);
+                filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#6C6A7A", endColorstr="#FFFFFF", GradientType=0);*/
+            }
+        }
+    }
+}
+
+.our_journey__section{
+    display: flex;
+    gap: 20px;
+    border-radius: 20px;
+    background-color: #F48B6C;
+    height: 95dvh;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+    .our_journey__detail_section{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        flex: 1;
+    }
+    .our_journey__gallery_section{
+        display: grid; 
+        grid-template-columns: 1fr 1fr; 
+        grid-template-rows: 1fr 1fr; 
+        gap: 20px; 
+        grid-template-areas: 
+          "founder__img worker__img"
+          "founder__img worker_working__img"; 
+        flex: .8;
+        height: 65%;
+        width: auto;
+        
+        div{
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        
+        .founder__img { 
+            grid-area: founder__img;
+            img {
+                height: 100%;
+                width: auto;
+            } 
+        }
+        .worker__img { 
+            grid-area: worker__img; 
+            img {
+                height: auto;
+                width: 100%;
+                /* margin-bottom: 59px; */
+                position: relative;
+                top: -32%;
+            }
+        }
+        .worker_working__img { 
+            grid-area: worker_working__img; 
+            img {
+                height: 100%;
+                width: auto;
+            } 
+        }
+    }
+}

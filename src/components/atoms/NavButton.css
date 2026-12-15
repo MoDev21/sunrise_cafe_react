@@ -1,12 +1,9 @@
 
-
-
-
 a {
-    color: black;
+    color: #6C6A7A;
     font-size: 16px;
     border-radius: 6px;
-    background: #2f323e00;
+    background-color: #FAF6F0;
     display: flex;
     padding: 12px 12px;
     align-items: center;
@@ -20,11 +17,13 @@ a {
 
     &:hover {
         /* box-shadow: var(--shadow); */
-        border: 1px solid #0000003f;
+        background-color: #F8B298;
+        color: white;
         cursor: pointer;
     }
     &:active {
-        border: 1px solid var(--border);
+        background-color: #F48B6C;
+        color: white;
     }
     .button-icon {
         height: 18px;
