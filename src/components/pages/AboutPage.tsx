@@ -113,7 +113,9 @@ export default function About() {
       <section className="our_journey__section">
         <div className="our_journey__detail_section">
           <h2>About us</h2>
-          <h3>Step inside, settle in, and make yourself at home. From your first morning sip to a leisurely catch-up with friends, our café is a welcoming place to pause, connect, and enjoy the little moments.</h3>
+          <p>We believe a great café is more than a place to grab a coffee—it’s a place to feel at home. Our story is shaped by the everyday moments that bring people together: the first sip of a thoughtfully brewed cup, the comfort of something freshly baked, and a friendly face behind the counter. With locally roasted beans, daily baking, and a love for our community, we put care into the little things that make each visit special. Whether you’re stopping in on your morning walk or settling in for a long conversation, there’s always a place for you here. Crafted with care, served with a smile—that’s what we’re all about.
+          <br /><br />
+          -CEO Jude LaFernierre</p>
         </div>
         <div className="our_journey__gallery_section">
           <div className="founder__img">
@@ -152,6 +154,31 @@ export default function About() {
           ))}
         </div>
       </section>
+
+      <section className="gallery_section">
+        <h2>Gallery</h2>
+        <div className="gallery_container">
+          <div className="big_picture">
+            <img src="src/assets/about_images/gallery/adrien-olichon-s640Zvexccc-unsplash.jpg" alt="" />
+          </div>
+          <div className="small_picture">
+            <img src="src/assets/about_images/gallery/johan-mouchet-MEZ0rALHk24-unsplash.jpg" alt="" />
+          </div>
+          <div className="large_picture">
+            <img src="src/assets/about_images/gallery/johan-mouchet-ttdlQ0Wgrp8-unsplash.jpg" alt="" />
+          </div>
+          <div className="big_picture_2">
+            <img src="src/assets/about_images/gallery/fumiaki-hayashi-mz7hhAUODr8-unsplash.jpg" alt="" />
+          </div>
+          <div className="large_picture_2">
+            <img src="src/assets/about_images/gallery/adrien-olichon-s640Zvexccc-unsplash.jpg" alt="" />
+          </div>
+          <div className="small_picture_2">
+            <img src="src/assets/about_images/gallery/rod-long-I79Pgmhmy5M-unsplash.jpg" alt="" />
+          </div>
+        </div>
+      </section>
+
 
       <Footer />
     </>

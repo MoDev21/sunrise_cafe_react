@@ -47,6 +47,10 @@
         flex-direction: column;
         gap: 20px;
         flex: 1;
+        color: #6C6A7A;
+        h2{
+            color: #6C6A7A;
+        }
     }
     .our_journey__gallery_section{
         display: grid; 
@@ -59,7 +63,7 @@
         flex: .8;
         height: 65%;
         width: auto;
-        
+
         div{
             border-radius: 20px;
             overflow: hidden;
@@ -90,4 +94,59 @@
             } 
         }
     }
+}
+
+.gallery_section {
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gallery_container {  
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 33.3% 33.3% 33.3%;
+    gap: 20px 20px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "big_picture big_picture big_picture big_picture big_picture large_picture_2 large_picture_2 large_picture_2 small_picture_2 small_picture_2"
+      "big_picture big_picture big_picture big_picture big_picture big_picture_2 big_picture_2 big_picture_2 big_picture_2 big_picture_2"
+      "small_picture small_picture large_picture large_picture large_picture big_picture_2 big_picture_2 big_picture_2 big_picture_2 big_picture_2";
+    height: 650px;
+    width: 75%;
+    div{
+        border-radius: 20px;
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Prevents image stretching */
+            display: block;
+            border-radius: 8px;
+        }
+    }
+}
+
+.big_picture { 
+    grid-area: big_picture; 
+}
+
+.small_picture { 
+    grid-area: small_picture; 
+}
+
+.large_picture { 
+    grid-area: large_picture; 
+}
+
+.big_picture_2 { 
+    grid-area: big_picture_2; 
+}
+
+.large_picture_2 { 
+    grid-area: large_picture_2; 
+}
+
+.small_picture_2 { 
+    grid-area: small_picture_2; 
 }
