@@ -18,6 +18,7 @@
         text-align: left;
         font-size: 32px;
         line-height: 1.2;
+        color: var(--light-neutral);
     }
     @media (max-width: 1024px) {
         padding: 32px 20px 24px;
@@ -54,30 +55,53 @@
     width: auto;
 }
 
-#next-steps {
-  display: flex;
-  border-top: 1px solid var(--border);
-  text-align: left;
 
-  & > div {
-    flex: 1 1 0;
-    padding: 32px;
-    @media (max-width: 1024px) {
-      padding: 24px 20px;
+.about_us_home__section{
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    justify-content: flex-end;
+    height: 100dvh;
+    background-image: url('src/assets/home_images/toa-heftiba-6bKpHAun4d8-unsplash.jpg');
+    color: var(--light-neutral);
+    .about_us_home__detail_section{
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        width: 35%;
+        background: #6C6A7A;
+        background: linear-gradient(270deg, rgba(108, 106, 122, 1) 65%, rgba(255, 255, 255, 0) 100%);
+        padding-left: 300px;
+        height: 100%;
+        justify-content: center;
+        h4{
+            text-align: left;
+        }
     }
-  }
-
-  .icon {
-    margin-bottom: 16px;
-    width: 22px;
-    height: 22px;
-  }
-
-  @media (max-width: 1024px) {
-    flex-direction: column;
-    text-align: center;
-  }
 }
+
+.testimonial__section{
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+    .testimonial__section__testimonial__row{
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+        justify-content: center; 
+    }
+}
+
+
 
 .testimonial__section {
     height: 100dvh;

@@ -1,0 +1,60 @@
+#contact_hero_section{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    place-content: center;
+    place-items: center;
+    flex-grow: 1;
+    align-items: flex-start;
+    height: 95dvh;
+    background-image: url(src/assets/home_images/anshu-a-esU8sgp31zg-unsplash.jpg);
+    background-size: cover;
+}
+
+
+.contact_hero_section__info {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    background-color: var(--primary-accent);
+    height: 100%;
+    padding: 0px 120px 0px 20px;
+    h2{
+        color: var(--dark-neutral);
+    }
+    
+    .opening_hours__container{
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: center;
+        .opening_hours__list{
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: stretch;
+            width: 100%;
+            gap: 10px;
+            .opening_hour {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+                p{
+                    font-size: 1.2rem;
+                }
+                .hours {
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: start;
+                    align-items: center;
+                    margin: 0;
+
+                }
+            }
+        }
+
+    }
+}

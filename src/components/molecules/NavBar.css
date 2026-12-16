@@ -19,7 +19,7 @@ nav {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    background-color: #FAF6F0;
+    background-color: var(--light-neutral);
     width: 80%;
     border-radius: 20px;
     padding: 0 20px;
@@ -29,5 +29,9 @@ nav {
         flex-direction: row;
         list-style: none;
         margin: 5px;
+        gap: 10px;
+        li Link{
+            padding: 20px;
+        }
     }
 }

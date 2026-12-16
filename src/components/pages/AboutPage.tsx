@@ -131,7 +131,7 @@ export default function About() {
       </section>
   
       <section className="commitment__section">
-        <h2>Customer Reviews</h2>
+        <h2>Our Commitments</h2>
         <div className="commitment__section_container">
           {commitments_array.map((commitment) => (
             <div
@@ -143,7 +143,8 @@ export default function About() {
               <div
                 className="commitment_card__content"
                 style={{
-                  background: `linear-gradient(0deg, ${commitment.color} 50%, rgba(255, 255, 255, 0) 100%)`
+                  background: `linear-gradient(0deg, ${commitment.color} 50%, rgba(255, 255, 255, 0) 100%)`,
+                  color: commitment.name === "community focus" ? '' : 'white'
                 }}
               >
                 <img src={commitment.icon} alt="" />
@@ -170,12 +171,13 @@ export default function About() {
           <div className="big_picture_2">
             <img src="src/assets/about_images/gallery/fumiaki-hayashi-mz7hhAUODr8-unsplash.jpg" alt="" />
           </div>
-          <div className="large_picture_2">
-            <img src="src/assets/about_images/gallery/adrien-olichon-s640Zvexccc-unsplash.jpg" alt="" />
-          </div>
           <div className="small_picture_2">
             <img src="src/assets/about_images/gallery/rod-long-I79Pgmhmy5M-unsplash.jpg" alt="" />
           </div>
+          <div className="large_picture_2">
+            <img src="src/assets/about_images/gallery/rr-abrot-pNIgH0y3upM-unsplash.jpg" alt="" />
+          </div>
+
         </div>
       </section>
 

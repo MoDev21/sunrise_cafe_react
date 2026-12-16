@@ -18,7 +18,7 @@ export default function MenuItem({id, image, name, tags, price, description}: Me
         <img src={image} alt="" />
       </div>
       <div className="menu_item__detaile_container">
-        <h4>{name}</h4>
+        <h5>{name}</h5>
         <div className="tags__container">
           {tags.map((tag) => (
             <div
@@ -33,7 +33,15 @@ export default function MenuItem({id, image, name, tags, price, description}: Me
           ))}
         </div>
 
-        <h5>{ description }</h5>
+        <p
+          style={{
+            textAlign: "left",
+            fontSize: "0.8rem",
+            lineHeight: "1.2"
+          }}
+        >
+          {description}
+        </p>
         <div className="buy_buttom__section">
           <button>Buy</button>
           <p className="price">{ price }$</p>

@@ -32,12 +32,17 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #9ca3af;
+    --primary-accent: #F48B6C;
+    --secondary-accent: #F7CD63;
+    --dark-neutral: #6C6A7A;
+    --light-neutral: #FAF6F0;
+    --base-accent:#F8B298;
+    --text: var(--dark-neutral);
     --text-h: #f3f4f6;
-    --bg: #6C6A7A;
-    --border: #2e303a;
+    --bg: var(--dark-neutral);
+    --border: var(--primary-accent);
     --code-bg: #1f2028;
-    --accent: #c084fc;
+
     --accent-bg: rgba(192, 132, 252, 0.15);
     --accent-border: rgba(192, 132, 252, 0.5);
     --social-bg: rgba(47, 48, 58, 0.5);
@@ -99,12 +104,12 @@ h3{
 }
 
 h4{
-    font-size: 20px;
+    font-size: 24px;
     margin: 0;
 }
 
 h5{
-    font-size: 12px;
+    font-size: 20px;
     line-height: 1.5;
     margin: 0;
 }
