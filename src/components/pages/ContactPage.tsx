@@ -1,8 +1,9 @@
-import { useState, type ChangeEvent } from "react";
+import { useState } from "react";
 import heroImg from '../../assets/hero.png'
 import reactLogo from '../../assets/react.svg'
 import viteLogo from '../../assets/vite.svg'
 import NavBar from '../molecules/NavBar'
+import TextInput from "../molecules/Input"
 import CTAButton from '../atoms/CTAButton'
 import MenuItem from '../molecules/MenuItem'
 import TestamonialBlock from '../molecules/TestamonialBlock'
@@ -158,27 +159,7 @@ export default function Home() {
     },
   ]
 
-  interface FormData {
-    name: string,
-    email: string,
-    subject: string,
-    message: string
-  }
 
-  const [formData, setFormData] = useState < FormData > ({
-    name: "",
-    email: "",
-    subject: "",
-    message: "",
-  })
-
-  function handleChange(e: ChangeEvent<HTMLInputElement>) {
-    const { name, value } = e.target;
-    setFormData((prev) => ({
-      ...prev,
-      [name]: value,
-    }));
-  }
   
   return (
     <>
@@ -221,17 +202,7 @@ export default function Home() {
       <section className="contact_form__section">
         <h2>Contact & Catering Form</h2>
         <div className="contact_form__inputs">
-          <form>
-            <label htmlFor="name">Name:</label>
-            <input
-              id="name"
-              type="name"
-              value={formData.name}
-              onChange={handleChange}
-              placeholder="Enter your name"
-            />
-            {/*<button type="submit">Submit</button>*/}
-          </form>
+          <TextInput />
         </div>
       </section>
   
